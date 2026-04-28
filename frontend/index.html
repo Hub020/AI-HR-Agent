@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>数字人面试陪练馆 MVP</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>数字人面试官（MVP）</h1>
+      <p class="sub">支持多轮追问、实时反馈、面试报告</p>
+
+      <section class="card">
+        <label>姓名 <input id="name" placeholder="请输入姓名" value="候选人A" /></label>
+        <label>
+          岗位
+          <select id="role">
+            <option value="frontend">前端</option>
+            <option value="product">产品</option>
+            <option value="operations">运营</option>
+          </select>
+        </label>
+        <label>
+          模式
+          <select id="mode">
+            <option value="normal">普通</option>
+            <option value="challenge">挑战</option>
+            <option value="stress">压力</option>
+          </select>
+        </label>
+        <button id="startBtn">开始面试</button>
+      </section>
+
+      <section class="card">
+        <h3>数字人提问</h3>
+        <div id="question" class="box">点击“开始面试”</div>
+        <textarea id="answer" rows="5" placeholder="请输入你的回答"></textarea>
+        <button id="submitBtn" disabled>提交回答</button>
+      </section>
+
+      <section class="card">
+        <h3>实时反馈</h3>
+        <ul id="feedback"></ul>
+      </section>
+
+      <section class="card">
+        <h3>面试报告</h3>
+        <pre id="report" class="box">面试结束后生成</pre>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
