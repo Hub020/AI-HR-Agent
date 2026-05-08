@@ -239,14 +239,20 @@ alembic -c alembic.ini upgrade head
 | Whisper 流式 + 打断追问 | `/ws/asr` 支持 **`partial` flush** 分片转写；WebSocket 面试支持 **`interrupt`/`interrupt_ack`** 与 **`answer` 45s 超时**；LLM 超时可用 **`OPENAI_CHAT_TIMEOUT`**（秒）。商用真流式 ASR / 与追问生成真正并行取消仍可作为后续迭代。 |
 | PostgreSQL + Alembic | **Alembic** 已接入，`001_initial_schema` 与 **`schema_ddl`** 同源；后续表结构变更请新增 revision。 |
 | 骨骼 / 眼神 + 仪表盘 | **`GET /api/stats/dashboard`** + 前端「训练仪表盘」与仪态亮度曲线；专业 MediaPipe / 眼神模型可再接。 |
-![alt text](image.png)
 
-![alt text](image-1.png)
+<img width="1273" height="983" alt="image" src="https://github.com/user-attachments/assets/583d545c-3726-45db-8302-4c7c0f373e8a" />
 
-![alt text](image-2.png)
+<img width="1225" height="966" alt="image" src="https://github.com/user-attachments/assets/abaf64c7-cb8f-409d-8cd8-7e72ae38a4e8" />
 
-![alt text](image-3.png)
 
-![alt text](image-4.png)
+<img width="1195" height="724" alt="image" src="https://github.com/user-attachments/assets/bb054251-deca-4fa7-9969-383203136677" />
 
-![alt text](image-5.png)"# AI-HR-Agent" 
+<img width="1090" height="872" alt="image" src="https://github.com/user-attachments/assets/cab1f2e1-4a70-47d8-9851-709e83c627af" />
+
+<img width="1143" height="861" alt="image" src="https://github.com/user-attachments/assets/ecdd6a2c-8cc9-43ca-8367-5d9b15a04f8f" />
+
+<img width="1164" height="630" alt="image" src="https://github.com/user-attachments/assets/69859f20-a229-45c3-81af-855a57ee9a76" />
+
+
+
+"# AI-HR-Agent" 
